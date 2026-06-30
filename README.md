@@ -90,16 +90,5 @@ Maturity Amt  : 90600.0
 - Validation
 - Java Console Application
 
----
-
-## Future Enhancements
-
-- GUI using JavaFX or Swing
-- Database integration using JDBC
-- Customer account management
-- Multiple deposit schemes
-- Transaction history
-
----
 
 
